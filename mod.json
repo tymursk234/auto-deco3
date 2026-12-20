@@ -1,0 +1,34 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "tymursk234.ai-auto-deco",
+	"name": "Auto Deco",
+	"version": "v1.2.0",
+	"developer": "tymursk234",
+	"description": "Darmowy auto-dekorator poziomów w edytorze: wybierz styl i gęstość, a mod sam rozmieści dekoracje. Bez internetu i bez kluczy API.",
+	"settings": {
+		"allowed-ids": {
+			"type": "string",
+			"name": "ID obiektów dekoracji",
+			"description": "Oddzielone przecinkami. Mod losuje z tej listy. Dopisz własne ID dekoracji.",
+			"default": "1,40"
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Maks. liczba nowych obiektów",
+			"default": 300,
+			"min": 10,
+			"max": 1500
+		},
+		"clearance": {
+			"type": "int",
+			"name": "Odstęp nad poziomem (w blokach)",
+			"description": "Dekoracje powstają co najmniej tyle bloków nad najwyższym obiektem w danej kolumnie, żeby nie blokowały trasy gracza.",
+			"default": 8,
+			"min": 3,
+			"max": 30
+		}
+	}
+}
